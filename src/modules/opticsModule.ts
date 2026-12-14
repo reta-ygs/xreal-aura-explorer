@@ -3,10 +3,7 @@ import type { CapabilityReport, ExperienceModule } from '../types.ts';
 type OpticsTab = 'fov' | 'ppd' | 'refresh' | 'dimming';
 type ContrastPreset = 'pure-black' | 'standard' | 'medium' | 'low' | 'inverted';
 type DimmingBgMode =
-  | 'pure-black'
-  | 'high-contrast'
-  | 'vivid-gradient'
-  | 'reticle';
+  'pure-black' | 'high-contrast' | 'vivid-gradient' | 'reticle';
 
 const STYLE_ID = 'xreal-optics-lab-styles';
 
