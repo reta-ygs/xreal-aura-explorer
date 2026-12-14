@@ -1,11 +1,7 @@
 import type * as THREE from 'three';
 
 export type ModuleId =
-  | 'optics'
-  | 'spatial-hand'
-  | 'environment'
-  | 'spatial-audio'
-  | 'guide';
+  'optics' | 'spatial-hand' | 'environment' | 'spatial-audio' | 'guide';
 
 export interface CapabilityReport {
   isSecureContext: boolean;
